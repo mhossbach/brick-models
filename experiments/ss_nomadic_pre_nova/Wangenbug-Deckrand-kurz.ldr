@@ -1,0 +1,519 @@
+0 SS Nomadic - Wangenbug / digital study only
+0 Name: Wangenbug-Deckrand-kurz.ldr
+0 // Stage 1
+0 // full-width forward cross tie
+1 0 80 20 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 // Stage 4
+0 // tapered skin and seam rail
+1 0 50 28 -20 0 0 1 0 1 0 -1 0 0 43723.dat
+0 // tapered skin and seam rail
+1 0 50 28 20 0 0 1 0 1 0 -1 0 0 43722.dat
+0 // long tie from the stern into B-Kimm
+1 0 200 28 0 1 0 0 0 1 0 0 0 1 2445.dat
+0 STEP
+0 // Stage 5
+0 // raked sternpost under horizontal courses
+1 320 50 36 -10 0 0 1 0 1 0 -1 0 0 3665.dat
+0 // raked sternpost under horizontal courses
+1 320 50 36 10 0 0 1 0 1 0 -1 0 0 3665.dat
+0 STEP
+0 // Stage 6
+0 // rounded shoulder
+1 0 40 28 20 0 0 -1 0 1 0 1 0 0 79491.dat
+0 // rounded shoulder
+1 0 40 28 -20 -1 0 0 0 1 0 0 0 -1 79491.dat
+0 // inboard seam strip
+1 0 50 20 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Stage 7
+0 // round outside edge of course
+1 0 40 12 -30 1 0 0 0 1 0 0 0 1 35480.dat
+0 // round outside edge of course
+1 0 40 12 30 1 0 0 0 1 0 0 0 1 35480.dat
+0 // central filler between side rails
+1 0 50 12 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Stage 8
+0 // inboard seam strip
+1 15 50 4 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Stage 11
+0 // upper diaphragm
+1 0 120 20 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 // diaphragm over longer waterline taper
+1 0 150 20 0 0 0 -1 0 1 0 1 0 0 3710.dat
+0 // B-Kimm full-depth carrier
+1 0 220 20 -10 1 0 0 0 1 0 0 0 1 44728.dat
+0 // B-Kimm full-depth carrier
+1 0 260 20 -10 1 0 0 0 1 0 0 0 1 44728.dat
+0 // B-Kimm full-depth carrier
+1 0 300 20 -10 1 0 0 0 1 0 0 0 1 44728.dat
+0 // short carrier does not touch the bilge
+1 0 180 20 -10 1 0 0 0 1 0 0 0 1 99781.dat
+0 // B-Kimm full-depth carrier
+1 0 220 20 10 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 // B-Kimm full-depth carrier
+1 0 260 20 10 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 // B-Kimm full-depth carrier
+1 0 300 20 10 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 // short carrier does not touch the bilge
+1 0 180 20 10 -1 0 0 0 1 0 0 0 -1 99781.dat
+0 STEP
+0 // Stage 12
+0 // four-wide diaphragm spans the old seam
+1 0 100 12 0 1 0 0 0 1 0 0 0 1 3031.dat
+0 // upper belt ties the forward modules
+1 0 220 12 0 1 0 0 0 1 0 0 0 1 3035.dat
+0 // lower diaphragm bridges x=128
+1 0 320 12 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 // Stage 13
+0 // last cross tie of extended coupon
+1 15 310 4 0 0 0 -1 0 1 0 1 0 0 3710.dat
+0 // last flat deck row before the ramp
+1 15 70 4 0 0 0 -1 0 1 0 1 0 0 3710.dat
+0 // ramp seat under the raised row
+1 15 110 4 0 0 0 -1 0 1 0 1 0 0 3710.dat
+0 // deck tie crosses the butt between the two black plates
+1 15 140 4 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 // forward deck backing
+1 15 220 4 0 1 0 0 0 1 0 0 0 1 3032.dat
+0 // deck backing at the open forward edge
+1 15 290 4 0 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
+0 // Stage 14
+0 // raised deck with two seated studs
+1 15 100 12 -30 0 0 1 0 1 0 -1 0 0 11477.dat
+0 // raised deck with two seated studs
+1 15 100 12 -10 0 0 1 0 1 0 -1 0 0 11477.dat
+0 // raised deck with two seated studs
+1 15 100 12 10 0 0 1 0 1 0 -1 0 0 11477.dat
+0 // raised deck with two seated studs
+1 15 100 12 30 0 0 1 0 1 0 -1 0 0 11477.dat
+0 // deck face
+1 15 220 -4 0 1 0 0 0 1 0 0 0 1 3035.dat
+0 // deck face forward of the rise
+1 15 130 -4 0 0 0 -1 0 1 0 1 0 0 3710.dat
+0 // infill beside the new girder at the old seam
+1 0 90 28 -30 1 0 0 0 1 0 0 0 1 3024.dat
+0 // shortened outer shoulder infill
+1 0 120 28 -30 1 0 0 0 1 0 0 0 1 3023.dat
+0 // extend infill alongside the longer flare
+1 0 150 28 -30 1 0 0 0 1 0 0 0 1 3024.dat
+0 // infill beside the new girder at the old seam
+1 0 90 28 30 1 0 0 0 1 0 0 0 1 3024.dat
+0 // shortened outer shoulder infill
+1 0 120 28 30 1 0 0 0 1 0 0 0 1 3023.dat
+0 // extend infill alongside the longer flare
+1 0 150 28 30 1 0 0 0 1 0 0 0 1 3024.dat
+0 STEP
+0 // Stage 15
+0 // crossbar over upper shell studs
+1 320 140 36 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 // Stage 16
+0 // longitudinal keel tie
+1 320 260 36 0 1 0 0 0 1 0 0 0 1 3795.dat
+0 // mount for the independent intermediate bilge
+1 320 180 36 0 1 0 0 0 1 0 0 0 1 3022.dat
+0 // inner dropped row for lower shell studs
+1 320 140 44 0 0 0 -1 0 1 0 1 0 0 3022.dat
+0 STEP
+0 // Stage 17
+0 // independent higher socket row keeps the intermediate radius
+1 0 170 44 -10 1 0 0 0 1 0 0 0 1 3386.dat
+0 // independent higher socket row keeps the intermediate radius
+1 0 190 44 -10 1 0 0 0 1 0 0 0 1 3386.dat
+0 // independent higher socket row keeps the intermediate radius
+1 0 170 44 10 -1 0 0 0 1 0 0 0 -1 3386.dat
+0 // independent higher socket row keeps the intermediate radius
+1 0 190 44 10 -1 0 0 0 1 0 0 0 -1 3386.dat
+0 STEP
+0 // Stage 20
+0 // quarter round on intermediate stud plane
+1 320 180 50 -44 1 0 0 0 0 -1 0 1 0 37352.dat
+0 // quarter round on intermediate stud plane
+1 320 180 50 44 -1 0 0 0 0 -1 0 -1 0 37352.dat
+0 // bilge shell using both heights of its stepped stud face
+1 320 140 44 -30 1 0 0 0 1 0 0 0 1 32803.dat
+0 // bilge shell using both heights of its stepped stud face
+1 320 140 44 30 -1 0 0 0 1 0 0 0 -1 32803.dat
+0 STEP
+0 // Stage 21
+0 // thin inboard anchor for plan easing
+1 0 180 30 -32 -1 0 0 0 0 1 0 1 0 3023.dat
+0 // backing rail
+1 0 260 30 -32 -1 0 0 0 0 1 0 1 0 3666.dat
+0 // thin inboard anchor for plan easing
+1 0 180 30 32 1 0 0 0 0 1 0 -1 0 3023.dat
+0 // backing rail
+1 0 260 30 32 1 0 0 0 0 1 0 -1 0 3666.dat
+0 STEP
+0 // Stage 22
+0 // raised outboard anchor for plan easing
+1 0 190 30 -40 -1 0 0 0 0 1 0 1 0 3024.dat
+0 // backing rail
+1 0 260 30 -40 -1 0 0 0 0 1 0 1 0 3666.dat
+0 // raised outboard anchor for plan easing
+1 0 190 30 40 1 0 0 0 0 1 0 -1 0 3024.dat
+0 // backing rail
+1 0 260 30 40 1 0 0 0 0 1 0 -1 0 3666.dat
+0 STEP
+0 // Stage 23
+0 // short fairing into the midship wall
+1 0 180 30 -32 0 0 1 1 0 0 0 1 0 11477.dat
+0 // flush belt above bilge
+1 0 260 30 -48 -1 0 0 0 0 1 0 1 0 6636.dat
+0 // short fairing into the midship wall
+1 0 180 30 32 0 0 1 -1 0 0 0 -1 0 11477.dat
+0 // flush belt above bilge
+1 0 260 30 48 1 0 0 0 0 1 0 -1 0 6636.dat
+0 STEP
+0 // Stage 24
+0 // original B-Kimm quarter round
+1 320 220 50 -48 1 0 0 0 0 -1 0 1 0 37352.dat
+0 // original B-Kimm quarter round
+1 320 260 50 -48 1 0 0 0 0 -1 0 1 0 37352.dat
+0 // original B-Kimm quarter round
+1 320 300 50 -48 1 0 0 0 0 -1 0 1 0 37352.dat
+0 // original B-Kimm quarter round
+1 320 220 50 48 -1 0 0 0 0 -1 0 -1 0 37352.dat
+0 // original B-Kimm quarter round
+1 320 260 50 48 -1 0 0 0 0 -1 0 -1 0 37352.dat
+0 // original B-Kimm quarter round
+1 320 300 50 48 -1 0 0 0 0 -1 0 -1 0 37352.dat
+0 STEP
+0 // Stage 25
+0 // next B-bilge mounting plane
+1 0 340 20 -10 1 0 0 0 1 0 0 0 1 44728.dat
+0 // next B-bilge mounting plane
+1 0 340 20 10 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 STEP
+0 // Stage 26
+0 // bridge between the two new bracket pairs
+1 0 360 12 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 // Stage 27
+0 // next B-bilge mounting plane
+1 0 380 20 -10 1 0 0 0 1 0 0 0 1 44728.dat
+0 // next B-bilge mounting plane
+1 0 380 20 10 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 STEP
+0 // Stage 28
+0 // last diaphragm row
+1 0 390 12 0 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
+0 // Stage 29
+0 // continuous deck bed over the four new rows
+1 15 360 4 0 1 0 0 0 1 0 0 0 1 3031.dat
+0 STEP
+0 // Stage 30
+0 // upper deck seam staggered by one stud
+1 15 320 -4 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 // upper deck seam staggered by one stud
+1 15 360 -4 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 // Stage 31
+0 // twin regular lower girder
+1 0 360 28 0 1 0 0 0 1 0 0 0 1 3020.dat
+0 STEP
+0 // Stage 32
+0 // twin regular lower girder
+1 320 360 36 0 1 0 0 0 1 0 0 0 1 3020.dat
+0 STEP
+0 // Stage 33
+0 // replace the old continuous plate with staggered sections
+1 320 240 44 0 1 0 0 0 1 0 0 0 1 3020.dat
+0 // sole cross-joint bridge extends across two rows per side
+1 320 320 44 0 1 0 0 0 1 0 0 0 1 3020.dat
+0 // split internal B sole bed, aft half
+1 320 370 44 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Stage 34
+0 // return original aft keel plate
+1 320 260 52 0 1 0 0 0 1 0 0 0 1 3795.dat
+0 STEP
+0 // Stage 35
+0 // continued 4-stud side backing
+1 0 360 30 -32 -1 0 0 0 0 1 0 1 0 3710.dat
+0 // continued 4-stud side backing
+1 0 360 30 32 1 0 0 0 0 1 0 -1 0 3710.dat
+0 STEP
+0 // Stage 36
+0 // continued 4-stud side backing
+1 0 360 30 -40 -1 0 0 0 0 1 0 1 0 3710.dat
+0 // continued 4-stud side backing
+1 0 360 30 40 1 0 0 0 0 1 0 -1 0 3710.dat
+0 STEP
+0 // Stage 37
+0 // flush external side tile
+1 0 360 30 -48 -1 0 0 0 0 1 0 1 0 2431.dat
+0 // flush external side tile
+1 0 360 30 48 1 0 0 0 0 1 0 -1 0 2431.dat
+0 STEP
+0 // Stage 38
+0 // original quarter round repeated at same datum
+1 320 340 50 -48 1 0 0 0 0 -1 0 1 0 37352.dat
+0 // original quarter round repeated at same datum
+1 320 380 50 -48 1 0 0 0 0 -1 0 1 0 37352.dat
+0 // original quarter round repeated at same datum
+1 320 340 50 48 -1 0 0 0 0 -1 0 -1 0 37352.dat
+0 // original quarter round repeated at same datum
+1 320 380 50 48 -1 0 0 0 0 -1 0 -1 0 37352.dat
+0 STEP
+0 // Stage 39
+0 // deck strap over x=160
+1 15 400 -4 0 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 // Stage 40
+0 // skin black return beneath retained splice
+1 0 410 4 -30 1 0 0 0 1 0 0 0 1 3024.dat
+0 // skin black return beneath retained splice
+1 0 410 12 -30 1 0 0 0 1 0 0 0 1 3024.dat
+0 // skin black return beneath retained splice
+1 0 410 4 30 1 0 0 0 1 0 0 0 1 3024.dat
+0 // skin black return beneath retained splice
+1 0 410 12 30 1 0 0 0 1 0 0 0 1 3024.dat
+0 STEP
+0 // Stage 41
+0 // twin upper normal spine ends at x=192
+1 15 440 4 0 1 0 0 0 1 0 0 0 1 3020.dat
+0 STEP
+0 // Stage 43
+0 // core bed beneath retained splice
+1 0 410 12 -10 1 0 0 0 1 0 0 0 1 3024.dat
+0 // core upper bed begins ahead of splice
+1 0 430 12 -10 1 0 0 0 1 0 0 0 1 36840.dat
+0 // core upper bed / separate upper skin seat
+1 0 460 12 -10 1 0 0 0 1 0 0 0 1 99780.dat
+0 // core bed beneath retained splice
+1 0 410 12 10 1 0 0 0 1 0 0 0 1 3024.dat
+0 // core upper bed begins ahead of splice
+1 0 430 12 10 -1 0 0 0 1 0 0 0 -1 36840.dat
+0 // core upper bed / separate upper skin seat
+1 0 460 12 10 -1 0 0 0 1 0 0 0 -1 99780.dat
+0 STEP
+0 // Stage 44
+0 // core aft branch to black WL and red radius
+1 0 420 20 -10 1 0 0 0 1 0 0 0 1 44728.dat
+0 // core outer layer continues below upper seat
+1 0 460 20 -10 1 0 0 0 1 0 0 0 1 3023.dat
+0 // core aft branch to black WL and red radius
+1 0 420 20 10 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 // core outer layer continues below upper seat
+1 0 460 20 10 1 0 0 0 1 0 0 0 1 3023.dat
+0 STEP
+0 // Stage 45
+0 // normal lower 2-wide spine
+1 0 430 28 0 1 0 0 0 1 0 0 0 1 3021.dat
+0 // L: shortened mounting fork
+1 0 490 28 0 1 0 0 0 1 0 0 0 1 3021.dat
+0 STEP
+0 // Stage 46
+0 // lower core joins existing lap
+1 320 420 36 0 1 0 0 0 1 0 0 0 1 3022.dat
+0 // core WL entry seat
+1 0 450 36 -10 1 0 0 0 1 0 0 0 1 36840.dat
+0 // core WL throat seat
+1 0 470 36 -10 1 0 0 0 1 0 0 0 1 36840.dat
+0 // core WL entry seat
+1 0 450 36 10 -1 0 0 0 1 0 0 0 -1 36840.dat
+0 // core WL throat seat
+1 0 470 36 10 -1 0 0 0 1 0 0 0 -1 36840.dat
+0 // J: shoulder double seat
+1 0 490 36 -10 1 0 0 0 1 0 0 0 1 73825.dat
+0 // J: shoulder double seat
+1 0 490 36 10 -1 0 0 0 1 0 0 0 -1 73825.dat
+0 // J: low shoulder seat
+1 0 510 36 -10 1 0 0 0 1 0 0 0 1 36840.dat
+0 // J: low shoulder seat
+1 0 510 36 10 -1 0 0 0 1 0 0 0 -1 36840.dat
+0 STEP
+0 // Stage 47
+0 // lower strap over x=160
+1 320 400 44 0 1 0 0 0 1 0 0 0 1 3022.dat
+0 STEP
+0 // Stage 49
+0 // new keel plate leaves its seam in a different course
+1 320 360 52 0 1 0 0 0 1 0 0 0 1 3020.dat
+0 STEP
+0 // Stage 51
+0 // core low cross tie, x168-176
+1 320 430 44 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 // L: retained after facet seat
+1 0 490 44 -10 1 0 0 0 1 0 0 0 1 36841.dat
+0 // L: retained after facet seat
+1 0 490 44 10 -1 0 0 0 1 0 0 0 -1 36841.dat
+0 STEP
+0 // Stage 52
+0 // J: retained sole footprint to 200
+1 320 490 52 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Stage 54
+0 // skin black WL entry
+1 0 420 30 -32 -1 0 0 0 0 1 0 1 0 3023.dat
+0 // skin backing for sheer bevel
+1 0 430 10 -32 -1 0 0 0 0 1 0 1 0 3024.dat
+0 // skin backing for sheer bevel
+1 0 450 10 -32 -1 0 0 0 0 1 0 1 0 3024.dat
+0 // skin black WL entry
+1 0 420 30 32 1 0 0 0 0 1 0 -1 0 3023.dat
+0 // skin backing for sheer bevel
+1 0 430 10 32 1 0 0 0 0 1 0 -1 0 3024.dat
+0 // skin backing for sheer bevel
+1 0 450 10 32 1 0 0 0 0 1 0 -1 0 3024.dat
+0 // skin downward seat behind WL
+1 0 460 34 -32 1 0 0 0 0 -1 0 1 0 99780.dat
+0 // skin spacer on upper curve
+1 0 490 14 -32 -1 0 0 0 0 1 0 1 0 3024.dat
+0 // skin backing for sheer bevel
+1 0 470 10 -32 -1 0 0 0 0 1 0 1 0 3024.dat
+0 // skin downward seat behind WL
+1 0 460 34 32 -1 0 0 0 0 -1 0 -1 0 99780.dat
+0 // skin spacer on upper curve
+1 0 490 14 32 1 0 0 0 0 1 0 -1 0 3024.dat
+0 // skin backing for sheer bevel
+1 0 470 10 32 1 0 0 0 0 1 0 -1 0 3024.dat
+0 STEP
+0 // Stage 55
+0 // skin black WL entry
+1 0 420 30 -40 -1 0 0 0 0 1 0 1 0 3023.dat
+0 // skin spacer on staggered courses
+1 0 450 34 -40 -1 0 0 0 0 1 0 1 0 3024.dat
+0 // skin black WL entry
+1 0 420 30 40 1 0 0 0 0 1 0 -1 0 3023.dat
+0 // skin spacer on staggered courses
+1 0 450 34 40 1 0 0 0 0 1 0 -1 0 3024.dat
+0 STEP
+0 // Stage 56
+0 // skin black WL entry
+1 0 420 30 -48 -1 0 0 0 0 1 0 1 0 3069b.dat
+0 // skin black WL entry
+1 0 420 30 48 1 0 0 0 0 1 0 -1 0 3069b.dat
+0 STEP
+0 // Stage 57
+0 // skin continuation transverse under WL lip
+1 320 460 48 -24 -1 0 0 0 -1 0 0 0 1 15068.dat
+0 // skin continuation transverse facet
+1 320 490 54 -24 1 0 0 0 0 -1 0 1 0 54200.dat
+0 // skin continuation transverse under WL lip
+1 320 460 48 24 1 0 0 0 -1 0 0 0 -1 15068.dat
+0 // skin continuation transverse facet
+1 320 490 54 24 -1 0 0 0 0 -1 0 -1 0 54200.dat
+0 STEP
+0 // Stage 58
+0 // skin upper black bevel
+1 0 440 10 -32 -1 0 0 0 0 1 0 1 0 85984.dat
+0 // skin continuation of B radius
+1 320 420 50 -48 1 0 0 0 0 -1 0 1 0 37352.dat
+0 // skin WL long curve x176-208
+1 0 480 34 -48 0 0 -1 -1 0 0 0 1 0 61678.dat
+0 // skin upper black bevel
+1 0 440 10 32 1 0 0 0 0 1 0 -1 0 85984.dat
+0 // skin continuation of B radius
+1 320 420 50 48 -1 0 0 0 0 -1 0 -1 0 37352.dat
+0 // skin WL long curve x176-208
+1 0 480 34 48 0 0 -1 1 0 0 0 -1 0 61678.dat
+0 // skin beveled last run at the higher datum
+1 0 470 10 -32 -1 0 0 0 0 1 0 1 0 54200.dat
+0 // skin upper short inset landing
+1 0 490 14 -40 -1 0 0 0 0 1 0 1 0 3070b.dat
+0 // skin beveled last run at the higher datum
+1 0 470 10 32 1 0 0 0 0 1 0 -1 0 54200.dat
+0 // skin upper short inset landing
+1 0 490 14 40 1 0 0 0 0 1 0 -1 0 3070b.dat
+0 STEP
+0 // Stage 60
+0 // J: bulkhead sill
+1 0 490 20 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 // J: upper root datum
+1 0 510 20 0 0 0 -1 0 1 0 1 0 0 15573.dat
+0 STEP
+0 // Stage 61
+0 // D: aft forked floor
+1 19 520 12 0 0 0 -1 0 1 0 1 0 0 73831.dat
+0 STEP
+0 // Stage 63
+0 // D: raised side tie
+1 0 530 6 -20 1 0 0 0 1 0 0 0 1 6190.dat
+0 // D: raised side tie
+1 0 530 6 20 1 0 0 0 1 0 0 0 1 6190.dat
+0 STEP
+0 // Stage 64
+0 // J: offset heel root
+1 320 510 44 0 0 0 -1 0 1 0 1 0 0 34103.dat
+0 // D: interlocking forward floor
+1 19 550 12 0 1 0 0 0 1 0 0 0 1 15397.dat
+0 STEP
+0 // Stage 66
+0 // D: transverse deck at bulkhead
+1 19 490 12 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Stage 68
+0 // H: bulkhead foot
+1 15 490 4 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Stage 69
+0 // J: two-sided transverse bearing
+1 0 540 20 0 1 0 0 0 1 0 0 0 1 52107.dat
+0 // J: stem post
+1 0 570 20 0 0 0 -1 0 1 0 1 0 0 4070.dat
+0 STEP
+0 // Stage 70
+0 // J: heel key
+1 320 530 44 0 1 0 0 0 1 0 0 0 1 3024.dat
+0 // J: rising independent stem shoe
+1 320 510 44 0 0 0 -1 0 1 0 1 0 0 13547.dat
+0 // H: bridge deck landing
+1 15 460 -4 0 1 0 0 0 1 0 0 0 1 3020.dat
+0 STEP
+0 // Stage 71
+0 // J: flush heel sole
+1 320 510 60 0 1 0 0 0 1 0 0 0 1 3024.dat
+0 STEP
+0 // Stage 72
+0 // J: two-row cheek key
+1 0 530 40 -18 0 0 -1 -1 0 0 0 1 0 3023.dat
+0 // J: two-row cheek key
+1 0 530 40 18 0 0 -1 1 0 0 0 -1 0 3023.dat
+0 STEP
+0 // Stage 73
+0 // J: lower half of curved cheek
+1 0 550 30 -34 0 0 -1 -1 0 0 0 1 0 50950.dat
+0 // J: lower half of curved cheek
+1 0 550 30 34 0 0 -1 1 0 0 0 -1 0 50950.dat
+0 STEP
+0 // Stage 74
+0 // J: cutaway lower cheek
+1 320 540 50 -10 0 0 -1 -1 0 0 0 1 0 29119.dat
+0 // J: cutaway lower cheek
+1 320 540 50 10 0 0 -1 1 0 0 0 -1 0 29120.dat
+0 STEP
+0 // Stage 76
+0 // J: stem cap
+1 0 584 30 0 0 -1 0 0 0 1 -1 0 0 3070b.dat
+0 STEP
+0 // Stage 85
+0 // continuous waterline taper without notches
+1 0 80 36 0 0 0 1 0 1 0 -1 0 0 4859.dat
+0 STEP
+0 // Stage 86
+0 // second continuous keel taper under black wing
+1 320 80 44 0 0 0 1 0 1 0 -1 0 0 4859.dat
+0 STEP
+0 // Stage 87
+0 // one six-stud keel strap across the wedge skins
+1 320 90 52 0 1 0 0 0 1 0 0 0 1 3021.dat
+0 STEP
+0 // Stage 90
+0 // rounded underside of the after lip
+1 0 20 12 0 1 0 0 0 1 0 0 0 1 2654.dat
+0 STEP
+0 // Stage 91
+0 // rounded shoulder
+1 15 40 12 20 0 0 -1 0 1 0 1 0 0 79491.dat
+0 // rounded shoulder
+1 15 40 12 -20 -1 0 0 0 1 0 0 0 -1 79491.dat
+0 // smooth after lip
+1 15 10 4 0 0 0 1 0 1 0 -1 0 0 1748.dat
